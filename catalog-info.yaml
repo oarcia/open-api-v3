@@ -1,0 +1,20 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: payments-api-3
+  description: nuevo front completo
+  annotations:
+    # --- GitHub ---
+    github.com/project-slug: oarcia/open-api-v3
+
+    # --- SonarQube (tarjeta de calidad/SAST en la página del componente) ---
+    # Formato: <instancia>/<projectKey>. "default" es la instancia de app-config.
+    sonarqube.org/project-key: default/oarcia_open-api-v3
+
+    # --- Kubernetes (tarjeta de estado de pods) ---
+    backstage.io/kubernetes-id: payments-api-3
+    backstage.io/kubernetes-namespace: demo-cncf
+spec:
+  type: service
+  lifecycle: experimental
+  owner: group:default/guests

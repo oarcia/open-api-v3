@@ -9,7 +9,7 @@ metadata:
 
     # --- SonarQube (tarjeta de calidad/SAST en la página del componente) ---
     # Formato: <instancia>/<projectKey>. "default" es la instancia de app-config.
-    sonarqube.org/project-key: default/oarcia_open-api-v3
+    sonarqube.org/project-key: oarcia_open-api-v3
 
     # --- Kubernetes (tarjeta de estado de pods) ---
     backstage.io/kubernetes-id: payments-api-3
